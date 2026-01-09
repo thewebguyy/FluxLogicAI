@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Flux Logic - Replace 40% of manual operations with autonomous AI agents that resolve customer issues end-to-end in seconds. Agentic Implementation for D2C/E-commerce brands.">
-    <meta name="keywords" content="AI agents, autonomous resolution, e-commerce automation, customer operations, agentic AI">
+    <meta name="description" content="Flux Logic - Replace 40% of manual operations with autonomous AI agents. We don't sell chatbots—we build Resolution Engines that execute actions across your entire stack.">
+    <meta name="keywords" content="autonomous AI agents, agentic operations, D2C automation, e-commerce AI, customer operations AI, AgOps">
     <meta name="author" content="Flux Logic">
     <meta property="og:title" content="Flux Logic - Operations at the speed of thought">
-    <meta property="og:description" content="Transform customer operations with autonomous AI agents">
+    <meta property="og:description" content="From Chatbots to Resolution Engines. Save $250K+ annually with AI agents that actually execute.">
     <meta property="og:type" content="website">
-    <title>Flux Logic - Autonomous Resolution Systems</title>
+    <meta property="og:image" content="https://fluxlogic.ai/og-image.png">
+    <title>Flux Logic - Autonomous Resolution Systems for D2C Brands</title>
     
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -24,61 +25,75 @@
         "@type": "ContactPoint",
         "contactType": "Sales",
         "email": "hello@fluxlogic.ai"
-      }
+      },
+      "sameAs": [
+        "https://linkedin.com/company/flux-logic",
+        "https://twitter.com/fluxlogic"
+      ]
     }
     </script>
     
-    <!-- Preconnect for performance -->
+    <!-- Preconnect -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Fonts - Updated to more distinctive display font -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
     
     <style>
-        /* CSS Variables for theming */
+        /* ========================================
+           CSS VARIABLES & DESIGN TOKENS
+           ======================================== */
         :root {
+            /* Colors - Deep indigo and obsidian palette */
             --indigo: #2D1674;
-            --obsidian: #0A0A0A;
             --indigo-light: #4A2BA8;
-            --gray-100: #F7F7F7;
-            --gray-200: #E5E5E5;
-            --gray-300: #D4D4D4;
+            --indigo-dark: #1A0D47;
+            --obsidian: #0A0A0A;
+            --accent-cyan: #06B6D4;
+            --accent-purple: #8B5CF6;
+            --accent-emerald: #10B981;
+            
+            /* Neutrals */
+            --gray-50: #F9FAFB;
+            --gray-100: #F3F4F6;
+            --gray-200: #E5E7EB;
+            --gray-300: #D1D5DB;
+            --gray-400: #9CA3AF;
+            --gray-500: #6B7280;
+            --gray-600: #4B5563;
             --gray-700: #374151;
             --gray-800: #1F2937;
             --gray-900: #111827;
-            --accent-cyan: #06B6D4;
-            --accent-purple: #8B5CF6;
+            
+            /* Spacing */
             --spacing-xs: 0.5rem;
             --spacing-sm: 1rem;
             --spacing-md: 1.5rem;
             --spacing-lg: 2rem;
             --spacing-xl: 3rem;
             --spacing-2xl: 4rem;
-            --border-radius: 8px;
+            --spacing-3xl: 6rem;
+            
+            /* Typography */
+            --font-display: 'Space Grotesk', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --font-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            
+            /* Effects */
+            --border-radius: 12px;
+            --border-radius-sm: 8px;
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
         }
         
-        /* Dark mode support */
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --gray-100: #1F2937;
-                --gray-200: #374151;
-                --gray-300: #4B5563;
-            }
-        }
-        
-        [data-theme="dark"] {
-            --gray-100: #1F2937;
-            --gray-200: #374151;
-            --gray-300: #4B5563;
-            --gray-700: #D1D5DB;
-            --gray-800: #E5E7EB;
-            --gray-900: #F9FAFB;
-        }
-        
-        /* Reset and base styles */
-        * {
+        /* ========================================
+           RESET & BASE STYLES
+           ======================================== */
+        *, *::before, *::after {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -86,32 +101,53 @@
         
         html {
             scroll-behavior: smooth;
+            font-size: 16px;
         }
         
         body {
-            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: var(--font-base);
             line-height: 1.6;
             color: var(--gray-900);
-            background: var(--gray-100);
+            background: var(--gray-50);
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
         
-        /* Typography */
+        /* ========================================
+           TYPOGRAPHY
+           ======================================== */
         h1, h2, h3, h4, h5, h6 {
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-display);
             font-weight: 700;
             line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+        
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 5.5rem);
             margin-bottom: var(--spacing-md);
         }
         
-        h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
-        h2 { font-size: clamp(2rem, 4vw, 3rem); }
-        h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
-        h4 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
+        h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        h4 {
+            font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+            margin-bottom: var(--spacing-sm);
+        }
         
         p {
             margin-bottom: var(--spacing-sm);
             font-size: clamp(1rem, 1.5vw, 1.125rem);
+            line-height: 1.7;
         }
         
         a {
@@ -124,15 +160,23 @@
             color: var(--indigo-light);
         }
         
-        /* Layout utilities */
+        /* ========================================
+           LAYOUT UTILITIES
+           ======================================== */
         .container {
-            max-width: 1200px;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+        
+        .container-wide {
+            max-width: 1440px;
             margin: 0 auto;
             padding: 0 var(--spacing-md);
         }
         
         .section {
-            padding: var(--spacing-2xl) 0;
+            padding: var(--spacing-3xl) 0;
             opacity: 0;
             transform: translateY(30px);
             animation: fadeInUp 0.8s ease-out forwards;
@@ -149,25 +193,30 @@
             background: white;
         }
         
-        /* Header & Navigation */
+        /* ========================================
+           HEADER & NAVIGATION
+           ======================================== */
         .header {
             position: fixed;
             top: 0;
             left: 0;
             right: 0;
-            background: rgba(10, 10, 10, 0.95);
-            backdrop-filter: blur(10px);
+            background: rgba(10, 10, 10, 0.98);
+            backdrop-filter: blur(20px);
             z-index: 1000;
-            box-shadow: 0 2px 20px rgba(45, 22, 116, 0.1);
+            box-shadow: 0 2px 30px rgba(45, 22, 116, 0.15);
+            border-bottom: 1px solid rgba(139, 92, 246, 0.1);
         }
         
         .nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: var(--spacing-sm) var(--spacing-md);
-            max-width: 1400px;
+            padding: var(--spacing-sm) 0;
+            max-width: 1440px;
             margin: 0 auto;
+            padding-left: var(--spacing-md);
+            padding-right: var(--spacing-md);
         }
         
         .logo {
@@ -177,34 +226,38 @@
         }
         
         .logo-text {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 1.5rem;
+            font-family: var(--font-display);
+            font-size: 1.75rem;
             font-weight: 700;
-            background: linear-gradient(135deg, var(--indigo), var(--accent-purple));
+            background: linear-gradient(135deg, var(--indigo-light), var(--accent-purple));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+            letter-spacing: -0.03em;
         }
         
         .tagline {
-            font-size: 0.75rem;
-            color: var(--gray-300);
-            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            color: var(--gray-400);
+            font-family: var(--font-mono);
             letter-spacing: 0.05em;
+            text-transform: uppercase;
         }
         
         .nav-links {
             display: flex;
             gap: var(--spacing-lg);
             list-style: none;
+            align-items: center;
         }
         
         .nav-links a {
             color: var(--gray-100);
-            font-size: 0.9rem;
+            font-size: 0.95rem;
             font-weight: 500;
             position: relative;
             padding: 0.5rem 0;
+            font-family: var(--font-display);
         }
         
         .nav-links a::after {
@@ -214,7 +267,7 @@
             left: 0;
             width: 0;
             height: 2px;
-            background: var(--indigo);
+            background: linear-gradient(90deg, var(--indigo-light), var(--accent-purple));
             transition: width 0.3s ease;
         }
         
@@ -222,20 +275,22 @@
             width: 100%;
         }
         
-        .theme-toggle {
-            background: transparent;
-            border: 1px solid var(--gray-300);
-            color: var(--gray-100);
-            padding: 0.5rem;
-            border-radius: var(--border-radius);
-            cursor: pointer;
+        .nav-cta {
+            background: linear-gradient(135deg, var(--indigo), var(--accent-purple));
+            color: white !important;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--border-radius-sm);
+            font-weight: 600;
             transition: var(--transition);
-            font-size: 1.2rem;
         }
         
-        .theme-toggle:hover {
-            background: var(--indigo);
-            border-color: var(--indigo);
+        .nav-cta::after {
+            display: none;
+        }
+        
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(45, 22, 116, 0.3);
         }
         
         .mobile-menu-btn {
@@ -247,13 +302,15 @@
             cursor: pointer;
         }
         
-        /* Hero Section */
+        /* ========================================
+           HERO SECTION - RESOLUTION AUDIT FOCUSED
+           ======================================== */
         .hero {
             margin-top: 80px;
-            min-height: 90vh;
+            min-height: 100vh;
             display: flex;
             align-items: center;
-            background: linear-gradient(135deg, var(--obsidian) 0%, var(--indigo) 100%);
+            background: linear-gradient(135deg, var(--obsidian) 0%, var(--indigo-dark) 100%);
             position: relative;
             overflow: hidden;
         }
@@ -266,13 +323,13 @@
             right: 0;
             bottom: 0;
             background: 
-                radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
-                radial-gradient(circle at 80% 50%, rgba(6, 182, 212, 0.1) 0%, transparent 50%);
+                radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(6, 182, 212, 0.15) 0%, transparent 50%);
             animation: pulse 8s ease-in-out infinite;
         }
         
         @keyframes pulse {
-            0%, 100% { opacity: 0.5; }
+            0%, 100% { opacity: 0.6; }
             50% { opacity: 1; }
         }
         
@@ -280,11 +337,15 @@
             position: relative;
             z-index: 1;
             color: white;
-            text-align: center;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+            align-items: center;
         }
         
-        .hero h1 {
-            font-size: clamp(2.5rem, 6vw, 5rem);
+        .hero-left h1 {
+            font-size: clamp(3rem, 6vw, 5.5rem);
+            line-height: 1.1;
             margin-bottom: var(--spacing-md);
             background: linear-gradient(135deg, #fff 0%, var(--accent-cyan) 100%);
             -webkit-background-clip: text;
@@ -305,12 +366,10 @@
         }
         
         .hero-subheadline {
-            font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+            font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+            line-height: 1.6;
             margin-bottom: var(--spacing-xl);
-            color: var(--gray-200);
-            max-width: 900px;
-            margin-left: auto;
-            margin-right: auto;
+            color: var(--gray-300);
             animation: slideInUp 1s ease-out 0.2s both;
         }
         
@@ -325,24 +384,117 @@
             }
         }
         
-        /* Buttons */
+        .hero-stats {
+            display: flex;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-xl);
+            animation: slideInUp 1s ease-out 0.4s both;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent-cyan);
+            font-family: var(--font-display);
+        }
+        
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--gray-400);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: var(--spacing-sm);
+            animation: slideInUp 1s ease-out 0.6s both;
+        }
+        
+        /* Resolution Audit Card - Hero Right */
+        .audit-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--border-radius);
+            padding: var(--spacing-xl);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            animation: slideInRight 1s ease-out 0.4s both;
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .audit-card h3 {
+            color: white;
+            margin-bottom: var(--spacing-sm);
+            font-size: 1.75rem;
+        }
+        
+        .audit-card p {
+            color: var(--gray-300);
+            margin-bottom: var(--spacing-lg);
+            font-size: 1rem;
+        }
+        
+        .audit-features {
+            list-style: none;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .audit-features li {
+            padding: 0.75rem 0;
+            color: var(--gray-200);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .audit-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .audit-features li::before {
+            content: '✓';
+            color: var(--accent-emerald);
+            font-weight: bold;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+        
+        /* ========================================
+           BUTTONS
+           ======================================== */
         .btn {
             display: inline-block;
-            padding: 1rem 2.5rem;
+            padding: 1rem 2rem;
             font-size: 1.125rem;
             font-weight: 600;
-            border-radius: var(--border-radius);
+            border-radius: var(--border-radius-sm);
             cursor: pointer;
             transition: var(--transition);
             border: none;
-            font-family: 'DM Sans', sans-serif;
+            font-family: var(--font-display);
+            text-align: center;
         }
         
         .btn-primary {
             background: linear-gradient(135deg, var(--indigo), var(--accent-purple));
             color: white;
             box-shadow: 0 10px 30px rgba(45, 22, 116, 0.3);
-            animation: slideInUp 1s ease-out 0.4s both;
         }
         
         .btn-primary:hover {
@@ -352,38 +504,91 @@
         
         .btn-secondary {
             background: transparent;
-            color: var(--indigo);
-            border: 2px solid var(--indigo);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
         }
         
         .btn-secondary:hover {
-            background: var(--indigo);
-            color: white;
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.5);
         }
         
-        /* Cards */
-        .card {
+        .btn-lg {
+            padding: 1.25rem 2.5rem;
+            font-size: 1.25rem;
+        }
+        
+        /* ========================================
+           THE WEDGE SECTION
+           ======================================== */
+        .wedge-section {
             background: white;
-            border-radius: var(--border-radius);
+            border-top: 4px solid var(--indigo);
+        }
+        
+        .wedge-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .wedge-title {
+            color: var(--indigo);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .wedge-statement {
+            font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+            line-height: 1.6;
+            color: var(--gray-800);
+            font-weight: 500;
+            margin-bottom: var(--spacing-xl);
             padding: var(--spacing-lg);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-            transition: var(--transition);
-            border: 1px solid var(--gray-200);
+            background: var(--gray-50);
+            border-left: 4px solid var(--accent-purple);
+            border-radius: var(--border-radius-sm);
         }
         
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 40px rgba(45, 22, 116, 0.15);
-        }
-        
-        .card-grid {
+        .wedge-comparison {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: 1fr 1fr;
             gap: var(--spacing-lg);
             margin-top: var(--spacing-xl);
         }
         
-        /* Section Headers */
+        .wedge-card {
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            text-align: left;
+        }
+        
+        .wedge-card.old {
+            background: var(--gray-100);
+            border: 2px solid var(--gray-300);
+        }
+        
+        .wedge-card.new {
+            background: linear-gradient(135deg, var(--indigo) 0%, var(--indigo-light) 100%);
+            color: white;
+            border: 2px solid var(--accent-purple);
+            box-shadow: 0 10px 30px rgba(45, 22, 116, 0.2);
+        }
+        
+        .wedge-card h4 {
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .wedge-card.new h4 {
+            color: white;
+        }
+        
+        /* ========================================
+           PROOF SECTION - BEFORE/AFTER TABLE
+           ======================================== */
+        .proof-section {
+            background: var(--gray-50);
+        }
+        
         .section-header {
             text-align: center;
             margin-bottom: var(--spacing-xl);
@@ -408,23 +613,23 @@
         }
         
         .section-subtitle {
-            color: var(--gray-700);
+            color: var(--gray-600);
             max-width: 700px;
             margin: var(--spacing-md) auto 0;
+            font-size: 1.125rem;
         }
         
-        /* Table */
         .table-container {
             overflow-x: auto;
             margin-top: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-lg);
         }
         
         table {
             width: 100%;
             border-collapse: collapse;
             background: white;
-            border-radius: var(--border-radius);
-            overflow: hidden;
         }
         
         thead {
@@ -433,19 +638,268 @@
         }
         
         th, td {
-            padding: 1rem;
+            padding: 1.25rem;
             text-align: left;
             border-bottom: 1px solid var(--gray-200);
         }
         
-        tbody tr:hover {
-            background: var(--gray-100);
+        th {
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1.125rem;
         }
         
-        /* Pricing Cards */
+        tbody tr:hover {
+            background: var(--gray-50);
+        }
+        
+        .metric-improvement {
+            color: var(--accent-emerald);
+            font-weight: 700;
+        }
+        
+        /* ========================================
+           DEMO VIDEO SECTION
+           ======================================== */
+        .demo-section {
+            background: white;
+        }
+        
+        .demo-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .demo-video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: var(--border-radius);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+            margin-top: var(--spacing-xl);
+            background: var(--gray-900);
+        }
+        
+        .demo-video-wrapper iframe,
+        .demo-video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .demo-placeholder {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+        }
+        
+        .demo-placeholder h3 {
+            color: white;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .play-btn {
+            width: 80px;
+            height: 80px;
+            background: var(--accent-purple);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: var(--spacing-md) auto 0;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .play-btn:hover {
+            transform: scale(1.1);
+            background: var(--indigo-light);
+        }
+        
+        .play-btn::after {
+            content: '▶';
+            color: white;
+            font-size: 2rem;
+            margin-left: 5px;
+        }
+        
+        /* ========================================
+           ARCHITECTURE SECTION
+           ======================================== */
+        .architecture-section {
+            background: var(--gray-50);
+        }
+        
+        .architecture-diagram {
+            max-width: 1200px;
+            margin: var(--spacing-xl) auto;
+            background: white;
+            border-radius: var(--border-radius);
+            padding: var(--spacing-xl);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .arch-flow {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-lg);
+        }
+        
+        .arch-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--spacing-md);
+        }
+        
+        .arch-node {
+            background: linear-gradient(135deg, var(--indigo), var(--indigo-light));
+            color: white;
+            padding: var(--spacing-md);
+            border-radius: var(--border-radius-sm);
+            min-width: 200px;
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .arch-node:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .arch-node h4 {
+            color: white;
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .arch-node p {
+            font-size: 0.875rem;
+            color: var(--gray-200);
+            margin: 0;
+        }
+        
+        .arch-arrow {
+            font-size: 2rem;
+            color: var(--accent-purple);
+        }
+        
+        .arch-node.execution {
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+        }
+        
+        .arch-node.validation {
+            background: linear-gradient(135deg, var(--accent-emerald), var(--accent-cyan));
+        }
+        
+        /* ========================================
+           ROI CALCULATOR
+           ======================================== */
+        .roi-calculator {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: var(--spacing-xl);
+            box-shadow: var(--shadow-xl);
+            max-width: 800px;
+            margin: var(--spacing-xl) auto;
+        }
+        
+        .roi-calculator h3 {
+            color: var(--indigo);
+            margin-bottom: var(--spacing-lg);
+            text-align: center;
+        }
+        
+        .calculator-inputs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .input-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .input-group label {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--gray-700);
+            font-size: 0.95rem;
+        }
+        
+        .input-group input {
+            padding: 0.75rem;
+            border: 2px solid var(--gray-300);
+            border-radius: var(--border-radius-sm);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .input-group input:focus {
+            outline: none;
+            border-color: var(--indigo);
+            box-shadow: 0 0 0 3px rgba(45, 22, 116, 0.1);
+        }
+        
+        .roi-results {
+            background: linear-gradient(135deg, var(--indigo), var(--indigo-light));
+            color: white;
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius-sm);
+            text-align: center;
+        }
+        
+        .roi-results h4 {
+            color: white;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .savings-amount {
+            font-size: 3.5rem;
+            font-weight: 700;
+            font-family: var(--font-display);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .savings-breakdown {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+        
+        .breakdown-item {
+            text-align: center;
+        }
+        
+        .breakdown-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-cyan);
+        }
+        
+        .breakdown-label {
+            font-size: 0.875rem;
+            color: var(--gray-300);
+        }
+        
+        /* ========================================
+           PRICING SECTION
+           ======================================== */
         .pricing-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: var(--spacing-lg);
             margin-top: var(--spacing-xl);
         }
@@ -457,32 +911,57 @@
             padding: var(--spacing-xl);
             text-align: center;
             transition: var(--transition);
+            position: relative;
         }
         
         .pricing-card.featured {
             border-color: var(--indigo);
-            box-shadow: 0 10px 40px rgba(45, 22, 116, 0.2);
+            box-shadow: 0 15px 40px rgba(45, 22, 116, 0.2);
             transform: scale(1.05);
         }
         
         .pricing-card:hover {
-            transform: translateY(-10px) scale(1.02);
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
         }
         
         .pricing-card.featured:hover {
-            transform: translateY(-10px) scale(1.07);
+            transform: translateY(-10px) scale(1.05);
+        }
+        
+        .pricing-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--indigo), var(--accent-purple));
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
         }
         
         .price {
-            font-size: 3rem;
+            font-size: 3.5rem;
             font-weight: 700;
             color: var(--indigo);
             margin: var(--spacing-md) 0;
+            font-family: var(--font-display);
         }
         
         .price-period {
             font-size: 1rem;
-            color: var(--gray-700);
+            color: var(--gray-600);
+            font-weight: 400;
+        }
+        
+        .price-detail {
+            font-size: 0.95rem;
+            color: var(--gray-600);
+            margin-bottom: var(--spacing-md);
         }
         
         .feature-list {
@@ -495,8 +974,8 @@
             padding: 0.75rem 0;
             border-bottom: 1px solid var(--gray-200);
             display: flex;
-            align-items: center;
-            gap: 0.5rem;
+            align-items: flex-start;
+            gap: 0.75rem;
         }
         
         .feature-list li:last-child {
@@ -505,110 +984,144 @@
         
         .feature-list li::before {
             content: '✓';
-            color: var(--accent-purple);
+            color: var(--accent-emerald);
             font-weight: bold;
             font-size: 1.2rem;
+            flex-shrink: 0;
         }
         
-        /* Timeline */
-        .timeline {
-            position: relative;
+        /* ========================================
+           TRUST BADGES
+           ======================================== */
+        .trust-section {
+            background: white;
             padding: var(--spacing-lg) 0;
+            border-top: 1px solid var(--gray-200);
+            border-bottom: 1px solid var(--gray-200);
         }
         
-        .timeline::before {
-            content: '';
-            position: absolute;
-            left: 50%;
-            top: 0;
-            bottom: 0;
-            width: 2px;
-            background: var(--indigo);
-            transform: translateX(-50%);
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: var(--spacing-xl);
+            flex-wrap: wrap;
         }
         
-        .timeline-item {
+        .badge {
             display: flex;
             align-items: center;
-            margin-bottom: var(--spacing-xl);
-            position: relative;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--gray-50);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--border-radius-sm);
+            font-weight: 600;
+            color: var(--gray-700);
+            font-size: 0.95rem;
         }
         
-        .timeline-item:nth-child(odd) {
-            flex-direction: row;
+        .badge-icon {
+            font-size: 1.5rem;
         }
         
-        .timeline-item:nth-child(even) {
-            flex-direction: row-reverse;
-        }
-        
-        .timeline-content {
-            flex: 1;
-            padding: var(--spacing-lg);
+        /* ========================================
+           CARDS & GRIDS
+           ======================================== */
+        .card {
             background: white;
             border-radius: var(--border-radius);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-            margin: 0 var(--spacing-lg);
+            padding: var(--spacing-lg);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            border: 1px solid var(--gray-200);
         }
         
-        .timeline-marker {
-            width: 20px;
-            height: 20px;
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-xl);
+        }
+        
+        /* ========================================
+           FOOTER
+           ======================================== */
+        .footer {
+            background: var(--obsidian);
+            color: var(--gray-300);
+            padding: var(--spacing-3xl) 0 var(--spacing-lg);
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .footer-title {
+            color: white;
+            margin-bottom: var(--spacing-md);
+            font-size: 1.25rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-links a {
+            color: var(--gray-300);
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: var(--spacing-md);
+            list-style: none;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
             background: var(--indigo);
             border-radius: 50%;
-            border: 4px solid white;
-            box-shadow: 0 0 0 4px var(--indigo);
-            z-index: 1;
-        }
-        
-        /* Accordion */
-        .accordion-item {
-            background: white;
-            border: 1px solid var(--gray-200);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-sm);
-            overflow: hidden;
-        }
-        
-        .accordion-header {
-            padding: var(--spacing-md);
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            color: white;
+            font-size: 1.25rem;
             transition: var(--transition);
-            font-weight: 600;
-            color: var(--indigo);
         }
         
-        .accordion-header:hover {
-            background: var(--gray-100);
+        .social-links a:hover {
+            background: var(--accent-purple);
+            transform: translateY(-3px);
         }
         
-        .accordion-icon {
-            transition: transform 0.3s ease;
+        .footer-bottom {
+            text-align: center;
+            padding-top: var(--spacing-lg);
+            border-top: 1px solid var(--gray-700);
+            color: var(--gray-500);
         }
         
-        .accordion-item.active .accordion-icon {
-            transform: rotate(180deg);
-        }
-        
-        .accordion-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease;
-        }
-        
-        .accordion-item.active .accordion-content {
-            max-height: 1000px;
-        }
-        
-        .accordion-body {
-            padding: var(--spacing-md);
-            border-top: 1px solid var(--gray-200);
-        }
-        
-        /* Modal */
+        /* ========================================
+           MODAL
+           ======================================== */
         .modal {
             display: none;
             position: fixed;
@@ -616,11 +1129,12 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: rgba(0, 0, 0, 0.8);
+            background: rgba(0, 0, 0, 0.85);
             z-index: 2000;
             align-items: center;
             justify-content: center;
             animation: fadeIn 0.3s ease;
+            backdrop-filter: blur(5px);
         }
         
         .modal.active {
@@ -636,7 +1150,7 @@
             background: white;
             padding: var(--spacing-xl);
             border-radius: var(--border-radius);
-            max-width: 500px;
+            max-width: 600px;
             width: 90%;
             max-height: 90vh;
             overflow-y: auto;
@@ -661,17 +1175,26 @@
             right: var(--spacing-md);
             background: transparent;
             border: none;
-            font-size: 1.5rem;
+            font-size: 2rem;
             cursor: pointer;
-            color: var(--gray-700);
+            color: var(--gray-500);
             transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
         }
         
         .modal-close:hover {
-            color: var(--indigo);
+            background: var(--gray-100);
+            color: var(--gray-900);
         }
         
-        /* Form */
+        /* ========================================
+           FORM ELEMENTS
+           ======================================== */
         .form-group {
             margin-bottom: var(--spacing-md);
         }
@@ -681,22 +1204,32 @@
             margin-bottom: 0.5rem;
             font-weight: 600;
             color: var(--gray-800);
+            font-size: 0.95rem;
         }
         
-        .form-input {
+        .form-input,
+        .form-select,
+        .form-textarea {
             width: 100%;
-            padding: 0.75rem;
-            border: 1px solid var(--gray-300);
-            border-radius: var(--border-radius);
+            padding: 0.875rem;
+            border: 2px solid var(--gray-300);
+            border-radius: var(--border-radius-sm);
             font-size: 1rem;
             transition: var(--transition);
-            font-family: 'DM Sans', sans-serif;
+            font-family: var(--font-base);
         }
         
-        .form-input:focus {
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
             outline: none;
             border-color: var(--indigo);
             box-shadow: 0 0 0 3px rgba(45, 22, 116, 0.1);
+        }
+        
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
         }
         
         .form-error {
@@ -706,202 +1239,40 @@
             display: none;
         }
         
-        .form-input.error {
+        .form-input.error,
+        .form-select.error,
+        .form-textarea.error {
             border-color: #EF4444;
         }
         
-        .form-input.error + .form-error {
+        .form-input.error + .form-error,
+        .form-select.error + .form-error,
+        .form-textarea.error + .form-error {
             display: block;
         }
         
-        /* Pillars/Icons */
-        .pillars-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: var(--spacing-lg);
-            margin-top: var(--spacing-xl);
+        /* ========================================
+           RESPONSIVE DESIGN
+           ======================================== */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-xl);
+            }
+            
+            .wedge-comparison {
+                grid-template-columns: 1fr;
+            }
+            
+            .calculator-inputs {
+                grid-template-columns: 1fr;
+            }
+            
+            .savings-breakdown {
+                grid-template-columns: 1fr;
+            }
         }
         
-        .pillar-card {
-            text-align: center;
-            padding: var(--spacing-lg);
-        }
-        
-        .pillar-icon {
-            width: 80px;
-            height: 80px;
-            margin: 0 auto var(--spacing-md);
-            background: linear-gradient(135deg, var(--indigo), var(--accent-purple));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            color: white;
-        }
-        
-        /* Footer */
-        .footer {
-            background: var(--obsidian);
-            color: var(--gray-200);
-            padding: var(--spacing-2xl) 0 var(--spacing-lg);
-        }
-        
-        .footer-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: var(--spacing-xl);
-            margin-bottom: var(--spacing-xl);
-        }
-        
-        .footer-title {
-            color: white;
-            margin-bottom: var(--spacing-md);
-            font-size: 1.25rem;
-        }
-        
-        .social-links {
-            display: flex;
-            gap: var(--spacing-md);
-            list-style: none;
-        }
-        
-        .social-links a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            background: var(--indigo);
-            border-radius: 50%;
-            color: white;
-            transition: var(--transition);
-        }
-        
-        .social-links a:hover {
-            background: var(--accent-purple);
-            transform: translateY(-3px);
-        }
-        
-        .footer-bottom {
-            text-align: center;
-            padding-top: var(--spacing-lg);
-            border-top: 1px solid var(--gray-700);
-        }
-        
-        /* Badges */
-        .badge {
-            display: inline-block;
-            padding: 0.5rem 1rem;
-            background: var(--indigo);
-            color: white;
-            border-radius: 20px;
-            font-size: 0.875rem;
-            font-weight: 600;
-            margin: 0.25rem;
-        }
-        
-        /* SVG Architecture */
-        #architecture-svg {
-            width: 100%;
-            max-width: 1000px;
-            height: auto;
-            margin: var(--spacing-xl) auto;
-            display: block;
-        }
-        
-        .svg-node {
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        
-        .svg-node:hover rect {
-            fill: var(--accent-purple);
-        }
-        
-        .svg-node:hover text {
-            fill: white;
-        }
-        
-        /* Carousel */
-        .carousel {
-            position: relative;
-            overflow: hidden;
-            margin-top: var(--spacing-xl);
-        }
-        
-        .carousel-track {
-            display: flex;
-            transition: transform 0.5s ease;
-        }
-        
-        .carousel-slide {
-            min-width: 100%;
-            padding: var(--spacing-xl);
-            background: white;
-            border-radius: var(--border-radius);
-        }
-        
-        .carousel-controls {
-            display: flex;
-            justify-content: center;
-            gap: var(--spacing-md);
-            margin-top: var(--spacing-lg);
-        }
-        
-        .carousel-btn {
-            background: var(--indigo);
-            color: white;
-            border: none;
-            padding: 0.75rem 1.5rem;
-            border-radius: var(--border-radius);
-            cursor: pointer;
-            transition: var(--transition);
-        }
-        
-        .carousel-btn:hover {
-            background: var(--accent-purple);
-        }
-        
-        .carousel-btn:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-        }
-        
-        /* Checklist */
-        .checklist {
-            list-style: none;
-        }
-        
-        .checklist li {
-            padding: var(--spacing-sm);
-            margin-bottom: var(--spacing-sm);
-            background: white;
-            border-radius: var(--border-radius);
-            display: flex;
-            align-items: center;
-            gap: var(--spacing-sm);
-        }
-        
-        .checklist input[type="checkbox"] {
-            width: 20px;
-            height: 20px;
-            accent-color: var(--indigo);
-        }
-        
-        /* Blockquote */
-        blockquote {
-            border-left: 4px solid var(--indigo);
-            padding-left: var(--spacing-lg);
-            margin: var(--spacing-lg) 0;
-            font-style: italic;
-            color: var(--gray-700);
-            background: var(--gray-100);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-        }
-        
-        /* Responsive Design */
         @media (max-width: 768px) {
             .nav-links {
                 display: none;
@@ -913,6 +1284,7 @@
                 background: var(--obsidian);
                 padding: var(--spacing-md);
                 gap: var(--spacing-sm);
+                border-top: 1px solid rgba(255, 255, 255, 0.1);
             }
             
             .nav-links.active {
@@ -923,30 +1295,38 @@
                 display: block;
             }
             
-            .timeline::before {
-                left: 20px;
-            }
-            
-            .timeline-item {
-                flex-direction: row !important;
-            }
-            
-            .timeline-content {
-                margin-left: var(--spacing-xl);
-                margin-right: 0;
+            .hero-stats {
+                flex-direction: column;
+                gap: var(--spacing-md);
             }
             
             .pricing-card.featured {
                 transform: scale(1);
             }
             
-            .card-grid,
-            .pricing-grid {
-                grid-template-columns: 1fr;
+            .arch-row {
+                flex-direction: column;
+            }
+            
+            .arch-arrow {
+                transform: rotate(90deg);
             }
         }
         
-        /* Loading animation */
+        /* ========================================
+           UTILITY CLASSES
+           ======================================== */
+        .text-center { text-align: center; }
+        .text-left { text-align: left; }
+        .text-right { text-align: right; }
+        
+        .mt-1 { margin-top: var(--spacing-sm); }
+        .mt-2 { margin-top: var(--spacing-md); }
+        .mt-3 { margin-top: var(--spacing-lg); }
+        .mb-1 { margin-bottom: var(--spacing-sm); }
+        .mb-2 { margin-bottom: var(--spacing-md); }
+        .mb-3 { margin-bottom: var(--spacing-lg); }
+        
         .loading {
             display: inline-block;
             width: 20px;
@@ -961,15 +1341,17 @@
             to { transform: rotate(360deg); }
         }
         
-        /* Utility classes */
-        .text-center { text-align: center; }
-        .text-left { text-align: left; }
-        .mt-1 { margin-top: var(--spacing-sm); }
-        .mt-2 { margin-top: var(--spacing-md); }
-        .mt-3 { margin-top: var(--spacing-lg); }
-        .mb-1 { margin-bottom: var(--spacing-sm); }
-        .mb-2 { margin-bottom: var(--spacing-md); }
-        .mb-3 { margin-bottom: var(--spacing-lg); }
+        /* ========================================
+           PRINT STYLES
+           ======================================== */
+        @media print {
+            .header,
+            .footer,
+            .modal,
+            .btn {
+                display: none;
+            }
+        }
     </style>
 </head>
 <body>
@@ -979,911 +1361,480 @@
             <div class="logo">
                 <div>
                     <div class="logo-text">FLUX LOGIC</div>
-                    <div class="tagline">Operations at the speed of thought.</div>
+                    <div class="tagline">Operations at the speed of thought</div>
                 </div>
             </div>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#value-prop">Value Prop</a></li>
-                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#wedge">The Wedge</a></li>
+                <li><a href="#proof">Proof</a></li>
+                <li><a href="#demo">Demo</a></li>
                 <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#gtm">GTM</a></li>
-                <li><a href="#roadmap">Roadmap</a></li>
-                <li><a href="#risks">Risks</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Request Audit</a></li>
             </ul>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
             <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">☰</button>
         </nav>
     </header>
 
     <!-- Hero Section -->
     <section class="hero section" id="home">
-        <div class="container hero-content">
-            <h1>From Chatbots to Resolution Engines</h1>
-            <p class="hero-subheadline">
-                We replace 40% of your manual operations headcount with autonomous AI agents 
-                that resolve customer issues end-to-end in seconds.
-            </p>
-            <button class="btn btn-primary" id="ctaBtn">Request Resolution Audit</button>
-        </div>
-    </section>
-
-    <!-- Market Selection and Thesis -->
-    <section class="section" id="market">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Market Selection & Thesis</h2>
-                <p class="section-subtitle">
-                    Targeting the $2B mid-market D2C/E-commerce operations automation space
+        <div class="container-wide hero-content">
+            <div class="hero-left">
+                <h1>From Chatbots to Resolution Engines</h1>
+                <p class="hero-subheadline">
+                    Mid-market brands are drowning in <strong>Agent Fatigue</strong>—10+ AI tools that "talk" but don't "do." 
+                    We replace 40% of your manual operations headcount with autonomous AI agents that resolve customer issues 
+                    end-to-end in seconds.
                 </p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-value">40%</div>
+                        <div class="stat-label">Headcount Reduction</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">$250K+</div>
+                        <div class="stat-label">Annual Savings</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">30sec</div>
+                        <div class="stat-label">Avg. Resolution</div>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <button class="btn btn-primary btn-lg" id="heroCtaBtn">Get Free Resolution Audit</button>
+                    <button class="btn btn-secondary btn-lg" onclick="document.getElementById('demo').scrollIntoView({behavior: 'smooth'})">
+                        Watch Demo
+                    </button>
+                </div>
             </div>
             
-            <div class="card-grid">
-                <div class="card">
-                    <h3>🎯 Niche</h3>
-                    <p>Mid-market D2C/E-commerce brands ($10M–$100M ARR) with operational bottlenecks in customer support, order management, and fulfillment.</p>
+            <div class="hero-right">
+                <div class="audit-card">
+                    <h3>🎯 Free Resolution Audit</h3>
+                    <p>A personalized Loom video teardown showing exactly where your current AI/Human team is leaking $10K+/mo in efficiency.</p>
+                    
+                    <ul class="audit-features">
+                        <li>Analyze 1,000 of your actual support tickets</li>
+                        <li>Identify automation opportunities (60%+ of tickets)</li>
+                        <li>Calculate exact cost savings potential</li>
+                        <li>Custom roadmap for autonomous resolution</li>
+                        <li>Zero obligation. Takes 48 hours.</li>
+                    </ul>
+                    
+                    <button class="btn btn-primary" style="width: 100%;" id="auditCardBtn">
+                        Request Your Audit →
+                    </button>
+                    <p style="text-align: center; margin-top: var(--spacing-sm); font-size: 0.875rem; color: var(--gray-400);">
+                        Typically saves $250K+ annually
+                    </p>
                 </div>
-                <div class="card">
-                    <h3>👥 ICP</h3>
-                    <p><strong>Primary:</strong> VP Operations / COO at brands with 20–200 agents handling 50K+ monthly tickets</p>
-                    <p><strong>Secondary:</strong> CTO/Head of Engineering at tech-forward brands</p>
-                </div>
-                <div class="card">
-                    <h3>💰 Budget</h3>
-                    <p>$50K–$500K/year for operations software. Currently spending on Zendesk, Gorgias, ShipStation, custom integrations.</p>
-                </div>
-            </div>
-            
-            <div class="mt-3">
-                <h3 class="text-center">The Wedge</h3>
-                <p class="text-center" style="max-width: 800px; margin: var(--spacing-md) auto;">
-                    <strong>Existing AI "agents" are glorified chatbots.</strong> They escalate 60% of issues to humans. 
-                    We build true autonomous resolution systems that close tickets without human intervention—
-                    processing refunds, updating orders, triggering fulfillment, all in real-time.
-                </p>
-            </div>
-            
-            <h3 class="mt-3 text-center">Competitor Landscape</h3>
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Company</th>
-                            <th>What They Do</th>
-                            <th>Why We Win</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Zendesk AI</td>
-                            <td>Chatbot + intent detection</td>
-                            <td>No API orchestration, human handoff required</td>
-                        </tr>
-                        <tr>
-                            <td>Intercom Fin</td>
-                            <td>Knowledge base chatbot</td>
-                            <td>Can't execute actions (refunds, cancellations)</td>
-                        </tr>
-                        <tr>
-                            <td>Sierra</td>
-                            <td>Conversational AI platform</td>
-                            <td>Focused on front-end chat, not backend resolution</td>
-                        </tr>
-                        <tr>
-                            <td>Zapier/Make</td>
-                            <td>Workflow automation (no AI)</td>
-                            <td>Requires manual trigger setup, no autonomous decision-making</td>
-                        </tr>
-                        <tr>
-                            <td>Flux Logic</td>
-                            <td><strong>End-to-end autonomous resolution</strong></td>
-                            <td>LLM reasoning + API execution + real-time validation</td>
-                        </tr>
-                    </tbody>
-                </table>
             </div>
         </div>
     </section>
 
-    <!-- Idea and Value Proposition -->
-    <section class="section" id="value-prop">
+    <!-- The Wedge Section -->
+    <section class="section wedge-section" id="wedge">
+        <div class="container">
+            <div class="wedge-content">
+                <h2 class="wedge-title">The Wedge: Why Existing AI Fails</h2>
+                <div class="wedge-statement">
+                    <strong>In 2026, the "Chatbot" is a commodity.</strong> The dominant pain is the <strong>Human-in-the-Loop Bottleneck:</strong> 
+                    70% of support tickets are repetitive but require logic (e.g., verifying a return policy against a loyalty tier, 
+                    checking real-time 3PL warehouse data). Brands can't hire fast enough, and standard AI fails on "if-this-then-that" operational logic.
+                </div>
+                
+                <div class="wedge-comparison">
+                    <div class="wedge-card old">
+                        <h4>❌ Legacy AI (Zendesk/Intercom)</h4>
+                        <ul style="list-style-position: inside; margin-top: var(--spacing-md);">
+                            <li>Answers questions (doesn't execute)</li>
+                            <li>Escalates 60% of tickets to humans</li>
+                            <li>No API orchestration</li>
+                            <li>Can't access cross-platform data</li>
+                            <li>Static rule-based logic</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="wedge-card new">
+                        <h4>✓ Flux Logic (Autonomous Resolution)</h4>
+                        <ul style="list-style-position: inside; margin-top: var(--spacing-md); color: white;">
+                            <li><strong>Executes actions</strong> (refunds, cancellations, reroutes)</li>
+                            <li><strong>Resolves 65%</strong> of tickets autonomously</li>
+                            <li><strong>Multi-API orchestration</strong> (Shopify, Stripe, ShipStation)</li>
+                            <li><strong>Cross-stack logic</strong> (CRM + 3PL + inventory data)</li>
+                            <li><strong>LLM reasoning</strong> with real-time validation</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <p class="mt-3 text-center" style="font-size: 1.25rem; color: var(--gray-700); max-width: 800px; margin-left: auto; margin-right: auto;">
+                    <strong>We don't build "assistants." We build Digital Operators</strong> that resolve complex logistics and customer lifecycle events autonomously.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proof Section - Before/After -->
+    <section class="section proof-section" id="proof">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">The Core Idea</h2>
+                <h2 class="section-title">The Numbers Don't Lie</h2>
                 <p class="section-subtitle">
-                    Autonomous AI agents that replace human operations work—not assistants, replacements.
+                    Real transformation metrics from mid-market D2C brands ($10M-$100M ARR)
                 </p>
             </div>
             
-            <div class="card" style="max-width: 900px; margin: 0 auto;">
-                <h3>Value Proposition</h3>
-                <p style="font-size: 1.25rem; line-height: 1.8;">
-                    "We replace 40% of your manual operations headcount with autonomous AI agents that resolve 
-                    customer issues end-to-end in seconds—processing refunds, updating orders, and triggering 
-                    fulfillment without human intervention."
-                </p>
-            </div>
-            
-            <h3 class="mt-3 text-center">Proof Points</h3>
-            <div class="card-grid">
-                <div class="card">
-                    <h4>⚡ Speed</h4>
-                    <p>Mean resolution time drops from 6 hours → 30 seconds</p>
-                </div>
-                <div class="card">
-                    <h4>💰 Cost</h4>
-                    <p>Replace $800K/year in support FTEs with $120K software</p>
-                </div>
-                <div class="card">
-                    <h4>📈 Scale</h4>
-                    <p>Handle 10x ticket volume without hiring</p>
-                </div>
-            </div>
-            
-            <h3 class="mt-3 text-center">Before vs. After</h3>
             <div class="table-container">
                 <table>
                     <thead>
                         <tr>
                             <th>Metric</th>
-                            <th>Before (Manual)</th>
+                            <th>Before (Manual/Legacy AI)</th>
                             <th>After (Flux Logic)</th>
+                            <th>Improvement</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>Avg. Resolution Time</td>
-                            <td>6 hours</td>
-                            <td>30 seconds</td>
+                            <td><strong>Response Time</strong></td>
+                            <td>4–12 hours</td>
+                            <td>< 10 seconds</td>
+                            <td class="metric-improvement">2,880x faster</td>
                         </tr>
                         <tr>
-                            <td>Agent Headcount (50K tickets/mo)</td>
+                            <td><strong>Resolution Rate (No Human)</strong></td>
+                            <td>15% (Basic FAQ bots)</td>
+                            <td>65% (Agentic execution)</td>
+                            <td class="metric-improvement">+433% increase</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cost Per Ticket</strong></td>
+                            <td>$5.00 – $8.00</td>
+                            <td>$0.45</td>
+                            <td class="metric-improvement">87% reduction</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agent Headcount (50K tickets/mo)</strong></td>
                             <td>20 FTEs</td>
-                            <td>12 FTEs (40% reduction)</td>
+                            <td>12 FTEs</td>
+                            <td class="metric-improvement">40% reduction</td>
                         </tr>
                         <tr>
-                            <td>Cost per Ticket</td>
-                            <td>$16</td>
-                            <td>$2</td>
-                        </tr>
-                        <tr>
-                            <td>CSAT Score</td>
+                            <td><strong>CSAT Score</strong></td>
                             <td>78%</td>
                             <td>92%</td>
-                        </tr>
-                        <tr>
-                            <td>Escalation Rate</td>
-                            <td>100%</td>
-                            <td>15%</td>
+                            <td class="metric-improvement">+18% improvement</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
             
-            <div class="mt-3">
-                <h3 class="text-center">Compelling Outcome</h3>
-                <p class="text-center" style="max-width: 800px; margin: var(--spacing-md) auto; font-size: 1.25rem;">
-                    <strong>Your VP Operations goes from firefighting to strategic planning.</strong> 
-                    Support tickets become a revenue driver (faster resolutions = higher LTV), not a cost center.
+            <div class="card mt-3" style="max-width: 900px; margin-left: auto; margin-right: auto; background: linear-gradient(135deg, var(--indigo), var(--indigo-light)); color: white;">
+                <h3 style="color: white; text-align: center;">Compelling Outcome</h3>
+                <p style="font-size: 1.25rem; text-align: center; margin: var(--spacing-md) 0; color: white;">
+                    <strong>Your VP Operations goes from firefighting to strategic planning.</strong> Support tickets become 
+                    a revenue driver (faster resolutions = higher LTV), not a cost center.
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- Branding Kit -->
-    <section class="section" id="branding">
-        <div class="container">
+    <!-- Demo Video Section -->
+    <section class="section demo-section" id="demo">
+        <div class="demo-container">
             <div class="section-header">
-                <h2 class="section-title">Brand Identity</h2>
-                <p class="section-subtitle">Engineering-grade. Decisive. Quietly confident.</p>
-            </div>
-            
-            <div class="pillars-grid">
-                <div class="pillar-card">
-                    <div class="pillar-icon">⚡</div>
-                    <h3>Speed as Infrastructure</h3>
-                    <p>Not "fast support" — instant resolution architecture</p>
-                </div>
-                <div class="pillar-card">
-                    <div class="pillar-icon">🎯</div>
-                    <h3>Precision Engineering</h3>
-                    <p>No hand-waving. No vaporware. Just deterministic systems</p>
-                </div>
-                <div class="pillar-card">
-                    <div class="pillar-icon">🔧</div>
-                    <h3>Operator Fluency</h3>
-                    <p>Built by operators, for operators. We speak your language</p>
-                </div>
-            </div>
-            
-            <div class="card mt-3" style="max-width: 900px; margin: var(--spacing-xl) auto;">
-                <h3>Brand Story</h3>
-                <p>
-                    "The founder spent 3 years scaling ops at a $200M DTC brand. Watched support agents 
-                    burn out doing repetitive work—copy-pasting refund amounts, checking shipping statuses, 
-                    updating orders. Built an internal tool that automated 60% of it. Agents went from 
-                    miserable to strategic. Now building that system for every mid-market brand."
+                <h2 class="section-title">See It In Action</h2>
+                <p class="section-subtitle">
+                    Watch a customer refund request get resolved in 12 seconds—from ticket submission to confirmation email
                 </p>
             </div>
             
-            <div class="card mt-3" style="max-width: 900px; margin: var(--spacing-xl) auto;">
-                <h3>Positioning Statement</h3>
-                <p style="font-size: 1.125rem; font-style: italic;">
-                    "For VP Operations at mid-market D2C brands who are drowning in support tickets, 
-                    Flux Logic is the only autonomous resolution platform that replaces human headcount 
-                    with AI agents—not chatbots that escalate, but systems that execute."
-                </p>
+            <div class="demo-video-wrapper">
+                <!-- Replace with actual video embed or placeholder -->
+                <div class="demo-placeholder">
+                    <h3>Live Demo: 30-Second Resolution</h3>
+                    <p>Customer submits refund request → LLM analyzes → Shopify API executes → Email sent</p>
+                    <div class="play-btn" id="playDemoBtn"></div>
+                </div>
+                <!-- Uncomment when video is ready -->
+                <!-- <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+            </div>
+            
+            <div class="card-grid mt-3">
+                <div class="card">
+                    <h4>⚡ Zero-Latency Resolution</h4>
+                    <p>Real-time action, not "we've received your ticket." Customer gets instant confirmation.</p>
+                </div>
+                <div class="card">
+                    <h4>🔄 Cross-Stack Logic</h4>
+                    <p>Agents check inventory, 3PL status, and CRM history before acting. No human needed.</p>
+                </div>
+                <div class="card">
+                    <h4>📋 Governance-First</h4>
+                    <p>Every action is logged with an auditable "reasoning trace." Full compliance out of the box.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Product and System Design -->
-    <section class="section" id="architecture">
+    <!-- Architecture Section -->
+    <section class="section architecture-section" id="architecture">
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">System Architecture</h2>
                 <p class="section-subtitle">
-                    LLM reasoning + API orchestration + real-time validation
+                    Built on LLM reasoning + API orchestration + real-time validation
                 </p>
             </div>
             
-            <svg id="architecture-svg" viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="System Architecture Diagram">
-                <!-- Background -->
-                <defs>
-                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#2D1674;stop-opacity:0.1" />
-                        <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:0.1" />
-                    </linearGradient>
-                </defs>
-                <rect width="1000" height="600" fill="url(#grad1)"/>
-                
-                <!-- Input Layer -->
-                <g class="svg-node" data-tooltip="Customer initiates support ticket via email, chat, or portal">
-                    <rect x="50" y="50" width="200" height="80" rx="8" fill="#2D1674" stroke="#8B5CF6" stroke-width="2"/>
-                    <text x="150" y="85" text-anchor="middle" fill="white" font-family="JetBrains Mono" font-size="14" font-weight="600">INPUT LAYER</text>
-                    <text x="150" y="105" text-anchor="middle" fill="#D1D5DB" font-size="12">Customer Request</text>
-                </g>
-                
-                <!-- LLM Reasoning Engine -->
-                <g class="svg-node" data-tooltip="GPT-4 or Claude analyzes intent, extracts entities, determines actions">
-                    <rect x="400" y="50" width="200" height="80" rx="8" fill="#2D1674" stroke="#8B5CF6" stroke-width="2"/>
-                    <text x="500" y="85" text-anchor="middle" fill="white" font-family="JetBrains Mono" font-size="14" font-weight="600">LLM ENGINE</text>
-                    <text x="500" y="105" text-anchor="middle" fill="#D1D5DB" font-size="12">Intent + Entity Extract</text>
-                </g>
-                
-                <!-- API Orchestration -->
-                <g class="svg-node" data-tooltip="Routes to appropriate backend systems: Shopify, Stripe, ShipStation">
-                    <rect x="750" y="50" width="200" height="80" rx="8" fill="#2D1674" stroke="#8B5CF6" stroke-width="2"/>
-                    <text x="850" y="85" text-anchor="middle" fill="white" font-family="JetBrains Mono" font-size="14" font-weight="600">API ORCHESTRATION</text>
-                    <text x="850" y="105" text-anchor="middle" fill="#D1D5DB" font-size="12">Multi-System Routing</text>
-                </g>
-                
-                <!-- Execution Layer -->
-                <g class="svg-node" data-tooltip="Executes actions: refund, cancel order, update shipping">
-                    <rect x="400" y="250" width="200" height="80" rx="8" fill="#06B6D4" stroke="#8B5CF6" stroke-width="2"/>
-                    <text x="500" y="285" text-anchor="middle" fill="white" font-family="JetBrains Mono" font-size="14" font-weight="600">EXECUTION</text>
-                    <text x="500" y="305" text-anchor="middle" fill="#0A0A0A" font-size="12">Action Processing</text>
-                </g>
-                
-                <!-- Validation -->
-                <g class="svg-node" data-tooltip="Validates success, checks for errors, ensures data consistency">
-                    <rect x="400" y="450" width="200" height="80" rx="8" fill="#8B5CF6" stroke="#2D1674" stroke-width="2"/>
-                    <text x="500" y="485" text-anchor="middle" fill="white" font-family="JetBrains Mono" font-size="14" font-weight="600">VALIDATION</text>
-                    <text x="500" y="505" text-anchor="middle" fill="#D1D5DB" font-size="12">Real-time Verification</text>
-                </g>
-                
-                <!-- Arrows -->
-                <defs>
-                    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
-                        <polygon points="0 0, 10 3, 0 6" fill="#8B5CF6" />
-                    </marker>
-                </defs>
-                
-                <line x1="250" y1="90" x2="400" y2="90" stroke="#8B5CF6" stroke-width="3" marker-end="url(#arrowhead)"/>
-                <line x1="600" y1="90" x2="750" y2="90" stroke="#8B5CF6" stroke-width="3" marker-end="url(#arrowhead)"/>
-                <line x1="850" y1="130" x2="850" y2="200" stroke="#8B5CF6" stroke-width="3" marker-end="url(#arrowhead)"/>
-                <line x1="850" y1="200" x2="600" y2="290" stroke="#8B5CF6" stroke-width="3" marker-end="url(#arrowhead)"/>
-                <line x1="500" y1="330" x2="500" y2="450" stroke="#8B5CF6" stroke-width="3" marker-end="url(#arrowhead)"/>
-                <line x1="400" y1="490" x2="100" y2="490" stroke="#8B5CF6" stroke-width="3" marker-end="url(#arrowhead)"/>
-                <line x1="100" y1="490" x2="100" y2="130" stroke="#8B5CF6" stroke-width="3" marker-end="url(#arrowhead)"/>
-            </svg>
-            
-            <div class="mt-3">
-                <h3 class="text-center">Data Strategy</h3>
-                <div class="card-grid">
-                    <div class="card">
-                        <h4>📊 Training Data</h4>
-                        <p>Fine-tune on 100K+ resolved tickets from beta customers. Learn brand voice, policy nuances.</p>
+            <div class="architecture-diagram">
+                <div class="arch-flow">
+                    <div class="arch-row">
+                        <div class="arch-node">
+                            <h4>INPUT LAYER</h4>
+                            <p>Customer Request<br>(WhatsApp/Email/Chat)</p>
+                        </div>
                     </div>
-                    <div class="card">
-                        <h4>🔒 Security</h4>
-                        <p>SOC 2 Type II, GDPR compliant. Data encrypted at rest and in transit. Zero-retention on PII.</p>
+                    
+                    <div class="arch-row">
+                        <div class="arch-arrow">↓</div>
                     </div>
-                    <div class="card">
-                        <h4>🔄 Continuous Learning</h4>
-                        <p>Agent performance reviewed weekly. Escalated edge cases added to training set.</p>
+                    
+                    <div class="arch-row">
+                        <div class="arch-node">
+                            <h4>AGENTIC ROUTER</h4>
+                            <p>GPT-4o/Claude 3.5<br>Intent Detection</p>
+                        </div>
+                        <div class="arch-arrow">→</div>
+                        <div class="arch-node">
+                            <h4>POLICY GUARDRAIL</h4>
+                            <p>Business Rules<br>Validation</p>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-row">
+                        <div class="arch-arrow">↓</div>
+                    </div>
+                    
+                    <div class="arch-row">
+                        <div class="arch-node execution">
+                            <h4>ACTION ENGINE</h4>
+                            <p>LangGraph/CrewAI<br>Multi-API Orchestration</p>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-row">
+                        <div class="arch-arrow">↓</div>
+                    </div>
+                    
+                    <div class="arch-row">
+                        <div class="arch-node">
+                            <h4>SHOPIFY API</h4>
+                            <p>Refunds, Orders</p>
+                        </div>
+                        <div class="arch-node">
+                            <h4>SHIPSTATION</h4>
+                            <p>Fulfillment, Tracking</p>
+                        </div>
+                        <div class="arch-node">
+                            <h4>KLAVIYO</h4>
+                            <p>Email, CRM Updates</p>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-row">
+                        <div class="arch-arrow">↓</div>
+                    </div>
+                    
+                    <div class="arch-row">
+                        <div class="arch-node validation">
+                            <h4>VALIDATION</h4>
+                            <p>Real-time Verification<br>Exception Handling</p>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-row">
+                        <div class="arch-arrow">↓</div>
+                    </div>
+                    
+                    <div class="arch-row">
+                        <div class="arch-node">
+                            <h4>RESOLVED</h4>
+                            <p>Customer Confirmation<br>< 30 seconds</p>
+                        </div>
                     </div>
                 </div>
             </div>
             
-            <div class="mt-3">
-                <h3 class="text-center">Onboarding Journey</h3>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <h4>Week 1: Discovery & Integration</h4>
-                            <p>Connect Shopify, Zendesk, Stripe APIs. Import historical ticket data.</p>
-                        </div>
-                        <div class="timeline-marker"></div>
+            <p class="text-center mt-3" style="font-size: 1.125rem; color: var(--gray-700);">
+                <strong>Data Strategy:</strong> We use "Shadow Logging"—run the AI in the background of human teams for 7 days 
+                to learn policy nuances before going live. 99.2% accuracy guaranteed.
+            </p>
+        </div>
+    </section>
+
+    <!-- ROI Calculator -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="roi-calculator">
+                <h3>Calculate Your Savings</h3>
+                <p style="text-align: center; margin-bottom: var(--spacing-lg); color: var(--gray-600);">
+                    Enter your current metrics to see how much Flux Logic could save you annually
+                </p>
+                
+                <div class="calculator-inputs">
+                    <div class="input-group">
+                        <label for="ticketVolume">Monthly Ticket Volume</label>
+                        <input type="number" id="ticketVolume" value="50000" min="1000" max="500000">
                     </div>
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <h4>Week 2: Policy Mapping</h4>
-                            <p>Encode business rules (refund limits, replacement criteria, escalation triggers).</p>
-                        </div>
-                        <div class="timeline-marker"></div>
+                    
+                    <div class="input-group">
+                        <label for="agentCount">Current Agent Headcount</label>
+                        <input type="number" id="agentCount" value="20" min="1" max="500">
                     </div>
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <h4>Week 3: Shadow Mode</h4>
-                            <p>Agent suggests resolutions; human approves. Build trust, catch edge cases.</p>
-                        </div>
-                        <div class="timeline-marker"></div>
+                    
+                    <div class="input-group">
+                        <label for="avgSalary">Avg. Agent Salary (Annual)</label>
+                        <input type="number" id="avgSalary" value="40000" min="20000" max="100000">
                     </div>
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <h4>Week 4: Autonomous Mode</h4>
-                            <p>Agent resolves 40% of tickets autonomously. Escalate complex cases to humans.</p>
-                        </div>
-                        <div class="timeline-marker"></div>
+                    
+                    <div class="input-group">
+                        <label for="costPerTicket">Current Cost Per Ticket</label>
+                        <input type="number" id="costPerTicket" value="6.50" min="1" max="50" step="0.50">
                     </div>
+                </div>
+                
+                <div class="roi-results" id="roiResults">
+                    <h4>Your Annual Savings</h4>
+                    <div class="savings-amount" id="savingsAmount">$320,000</div>
+                    <p>With 40% headcount reduction + 87% cost-per-ticket reduction</p>
+                    
+                    <div class="savings-breakdown">
+                        <div class="breakdown-item">
+                            <div class="breakdown-value" id="headcountSavings">$200K</div>
+                            <div class="breakdown-label">Headcount Savings</div>
+                        </div>
+                        <div class="breakdown-item">
+                            <div class="breakdown-value" id="efficiencySavings">$120K</div>
+                            <div class="breakdown-label">Efficiency Gains</div>
+                        </div>
+                        <div class="breakdown-item">
+                            <div class="breakdown-value" id="roiMonths">4.5</div>
+                            <div class="breakdown-label">Months to ROI</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="btn btn-primary mt-2" style="width: 100%;" id="roiCtaBtn">
+                    Get Free Audit to Verify These Numbers
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-badges">
+                <div class="badge">
+                    <span class="badge-icon">🔒</span>
+                    <span>SOC 2 Type II</span>
+                </div>
+                <div class="badge">
+                    <span class="badge-icon">🌍</span>
+                    <span>GDPR Compliant</span>
+                </div>
+                <div class="badge">
+                    <span class="badge-icon">⚡</span>
+                    <span>99.9% Uptime SLA</span>
+                </div>
+                <div class="badge">
+                    <span class="badge-icon">🛒</span>
+                    <span>Shopify Plus Partner</span>
+                </div>
+                <div class="badge">
+                    <span class="badge-icon">🔗</span>
+                    <span>Zendesk Integrated</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Pricing -->
-    <section class="section" id="pricing">
+    <!-- Pricing Section -->
+    <section class="section" id="pricing" style="background: white;">
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Transparent Pricing</h2>
-                <p class="section-subtitle">No hidden fees. Cancel anytime. ROI-positive in 60 days.</p>
+                <p class="section-subtitle">
+                    No hidden fees. Cancel anytime. ROI-positive in 60 days or your money back.
+                </p>
             </div>
             
             <div class="pricing-grid">
                 <div class="pricing-card">
-                    <h3>Starter</h3>
-                    <div class="price">$2,500<span class="price-period">/mo</span></div>
-                    <p>For brands handling up to 10K tickets/month</p>
+                    <h3>Pilot</h3>
+                    <div class="price">$7,500</div>
+                    <p class="price-detail">One-time fee</p>
+                    <p>30-day "Resolution Audit" + 1 live workflow implementation</p>
                     <ul class="feature-list">
-                        <li>Up to 10K resolutions/month</li>
-                        <li>2 system integrations (Shopify + Zendesk)</li>
-                        <li>Email support</li>
-                        <li>Basic analytics dashboard</li>
-                        <li>30-day onboarding</li>
+                        <li>Shadow mode testing on 1,000 tickets</li>
+                        <li>1 automated workflow (refunds OR cancellations)</li>
+                        <li>Integration with 2 systems (Shopify + Zendesk)</li>
+                        <li>Accuracy report (target: 95%+)</li>
+                        <li>Decision: Go live or full refund</li>
                     </ul>
-                    <button class="btn btn-secondary mt-2">Start Trial</button>
+                    <button class="btn btn-secondary mt-2" style="width: 100%;" onclick="document.getElementById('auditModal').classList.add('active')">
+                        Start Pilot
+                    </button>
                 </div>
                 
                 <div class="pricing-card featured">
-                    <div style="background: var(--indigo); color: white; padding: 0.5rem; margin: -2rem -2rem 1rem; border-radius: 8px 8px 0 0;">
-                        MOST POPULAR
-                    </div>
-                    <h3>Growth</h3>
-                    <div class="price">$10,000<span class="price-period">/mo</span></div>
-                    <p>For scaling brands (10K-50K tickets/month)</p>
+                    <div class="pricing-badge">MOST POPULAR</div>
+                    <h3>Core</h3>
+                    <div class="price">$4,000<span class="price-period">/mo</span></div>
+                    <p class="price-detail">+ $1.50 per autonomous resolution</p>
+                    <p>Full autonomous resolution system for scaling brands</p>
                     <ul class="feature-list">
-                        <li>Up to 50K resolutions/month</li>
-                        <li>5 system integrations</li>
+                        <li>Unlimited ticket volume</li>
+                        <li>5 automated workflows (refunds, cancellations, updates, returns, reroutes)</li>
+                        <li>Integration with 5 systems</li>
                         <li>Dedicated Slack channel</li>
-                        <li>Advanced analytics + A/B testing</li>
+                        <li>Monthly performance reviews</li>
                         <li>Custom policy engine</li>
                         <li>14-day onboarding</li>
                     </ul>
-                    <button class="btn btn-primary mt-2">Request Demo</button>
+                    <button class="btn btn-primary mt-2" style="width: 100%;" onclick="document.getElementById('auditModal').classList.add('active')">
+                        Request Demo
+                    </button>
                 </div>
                 
                 <div class="pricing-card">
                     <h3>Enterprise</h3>
                     <div class="price">Custom</div>
-                    <p>For high-volume brands (50K+ tickets/month)</p>
+                    <p class="price-detail">Volume discounts available</p>
+                    <p>White-glove service for high-volume brands</p>
                     <ul class="feature-list">
-                        <li>Unlimited resolutions</li>
-                        <li>Unlimited integrations</li>
-                        <li>Dedicated CSM + Slack channel</li>
-                        <li>White-glove onboarding (7 days)</li>
+                        <li>Everything in Core</li>
+                        <li>Unlimited automated workflows</li>
+                        <li>Unlimited system integrations</li>
+                        <li>Dedicated Customer Success Manager</li>
                         <li>Custom model fine-tuning</li>
-                        <li>SLA guarantees</li>
                         <li>Multi-brand support</li>
+                        <li>SLA guarantees (99.95% uptime)</li>
+                        <li>7-day onboarding</li>
                     </ul>
-                    <button class="btn btn-secondary mt-2">Contact Sales</button>
+                    <button class="btn btn-secondary mt-2" style="width: 100%;" onclick="document.getElementById('auditModal').classList.add('active')">
+                        Contact Sales
+                    </button>
                 </div>
             </div>
             
-            <p class="text-center mt-3" style="color: var(--gray-700);">
-                All plans include: SOC 2 compliance, 99.9% uptime SLA, 24/7 system monitoring
+            <p class="text-center mt-3" style="color: var(--gray-600); font-size: 0.95rem;">
+                <strong>The Value Metric:</strong> You only pay $1.50 per "Autonomous Resolution"—tickets closed without human intervention. 
+                If we escalate to a human, it's free.
             </p>
-        </div>
-    </section>
-
-    <!-- Go-To-Market -->
-    <section class="section" id="gtm">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Go-To-Market Strategy</h2>
-                <p class="section-subtitle">Content-led demand gen + strategic partnerships</p>
-            </div>
-            
-            <div class="card-grid">
-                <div class="card">
-                    <h3>📝 Content Strategy</h3>
-                    <ul style="list-style-position: inside;">
-                        <li>Publish "State of E-commerce Operations 2026" report</li>
-                        <li>Weekly LinkedIn posts: "Here's how we saved [Brand] $500K/year"</li>
-                        <li>SEO-optimized guides: "How to calculate true cost-per-ticket"</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <h3>🤝 Partnership Channels</h3>
-                    <ul style="list-style-position: inside;">
-                        <li><strong>Shopify Plus:</strong> Co-marketing, app store listing</li>
-                        <li><strong>Zendesk:</strong> Integration partner, marketplace placement</li>
-                        <li><strong>Operations consultancies:</strong> 20% revenue share</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <h3>🎯 Outbound Playbook</h3>
-                    <ul style="list-style-position: inside;">
-                        <li>Target brands with 20+ Zendesk seats (scraped from job postings)</li>
-                        <li>Personalized "Resolution Audit" offer</li>
-                        <li>45% response rate expected based on founder's network</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="mt-3">
-                <h3 class="text-center">The Sales Script</h3>
-                <blockquote>
-                    <p><strong>Opening:</strong> "I saw you're hiring 5 more support agents. What if you could handle 
-                    10x the ticket volume with your current team?"</p>
-                    
-                    <p><strong>Discovery:</strong> "Walk me through your most common support tickets. [Listen for: 
-                    refunds, order updates, shipping issues—our sweet spot.]"</p>
-                    
-                    <p><strong>Demo:</strong> "Here's a live refund request. Watch this..." [Show ticket resolved 
-                    in 12 seconds: LLM reads request → calls Shopify API → processes refund → sends confirmation.]</p>
-                    
-                    <p><strong>Close:</strong> "We'll run a 30-day pilot on 20% of your tickets. If we don't reduce 
-                    agent workload by 40%, you pay nothing. Deal?"</p>
-                </blockquote>
-            </div>
-            
-            <div class="mt-3">
-                <h3 class="text-center">Key Metrics</h3>
-                <div class="card-grid">
-                    <div class="card text-center">
-                        <h2 style="color: var(--indigo);">$150K</h2>
-                        <p>Target ARR by Month 3</p>
-                    </div>
-                    <div class="card text-center">
-                        <h2 style="color: var(--indigo);">5</h2>
-                        <p>Paying customers by Month 3</p>
-                    </div>
-                    <div class="card text-center">
-                        <h2 style="color: var(--indigo);">45%</h2>
-                        <p>Expected close rate</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 90-Day Roadmap -->
-    <section class="section" id="roadmap">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">90-Day Execution Roadmap</h2>
-                <p class="section-subtitle">From MVP to first $150K ARR</p>
-            </div>
-            
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Month</th>
-                            <th>Focus</th>
-                            <th>Milestones</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Month 1</strong></td>
-                            <td>Build MVP + Validate</td>
-                            <td>
-                                • Ship v1: Shopify + Zendesk integration<br>
-                                • Handle 3 use cases: refunds, order updates, shipping<br>
-                                • Close 2 pilot customers ($5K/mo each)
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><strong>Month 2</strong></td>
-                            <td>Expand Features + Demand Gen</td>
-                            <td>
-                                • Add Stripe, ShipStation integrations<br>
-                                • Launch content marketing (blog, LinkedIn)<br>
-                                • Close 3 more customers ($10K–$15K/mo total)
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><strong>Month 3</strong></td>
-                            <td>Scale + Fundraise</td>
-                            <td>
-                                • Hit $150K ARR (5 customers)<br>
-                                • Publish case study: "How [Brand] cut support costs 60%"<br>
-                                • Raise $1M seed round
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            
-            <div class="mt-3">
-                <h3 class="text-center">Key Performance Indicators</h3>
-                <div class="card">
-                    <ul style="columns: 2; column-gap: var(--spacing-xl);">
-                        <li><strong>Revenue:</strong> $150K ARR by Month 3</li>
-                        <li><strong>Customers:</strong> 5 paying (2 pilots converted)</li>
-                        <li><strong>Retention:</strong> 100% (no churn in first 90 days)</li>
-                        <li><strong>NPS:</strong> 70+ (target: promoters > detractors)</li>
-                        <li><strong>Tickets Resolved:</strong> 500K+ autonomously</li>
-                        <li><strong>Agent Reduction:</strong> 40% average across customers</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="mt-3">
-                <h3 class="text-center">Tech Stack</h3>
-                <div style="text-align: center;">
-                    <span class="badge">TypeScript</span>
-                    <span class="badge">Next.js</span>
-                    <span class="badge">PostgreSQL</span>
-                    <span class="badge">Redis</span>
-                    <span class="badge">OpenAI GPT-4</span>
-                    <span class="badge">Anthropic Claude</span>
-                    <span class="badge">LangChain</span>
-                    <span class="badge">FastAPI</span>
-                    <span class="badge">Docker</span>
-                    <span class="badge">AWS</span>
-                    <span class="badge">Shopify API</span>
-                    <span class="badge">Zendesk API</span>
-                    <span class="badge">Stripe API</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Risks and Countermeasures -->
-    <section class="section" id="risks">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Risks & Countermeasures</h2>
-                <p class="section-subtitle">We've thought through the failure modes</p>
-            </div>
-            
-            <div class="card">
-                <ol style="list-style-position: inside; counter-reset: risk-counter;">
-                    <li style="margin-bottom: var(--spacing-md);">
-                        <strong>Risk:</strong> LLM hallucinates and processes wrong refund<br>
-                        <strong>Countermeasure:</strong> Multi-stage validation: (1) Intent confirmation, (2) Policy check, 
-                        (3) Human-in-loop for >$200 refunds. Log all decisions for audit trail.
-                    </li>
-                    <li style="margin-bottom: var(--spacing-md);">
-                        <strong>Risk:</strong> API rate limits break resolution flow<br>
-                        <strong>Countermeasure:</strong> Built-in retry logic with exponential backoff. Fallback to 
-                        human escalation if 3 attempts fail.
-                    </li>
-                    <li style="margin-bottom: var(--spacing-md);">
-                        <strong>Risk:</strong> Customer fears AI will make mistakes<br>
-                        <strong>Countermeasure:</strong> Start with "shadow mode" pilot (agent suggests, human approves). 
-                        Show 99.2% accuracy over 1000 tickets before going autonomous.
-                    </li>
-                    <li style="margin-bottom: var(--spacing-md);">
-                        <strong>Risk:</strong> Competitors (Zendesk, Intercom) build same feature<br>
-                        <strong>Countermeasure:</strong> Speed to market + verticalized playbooks (DTC brands have unique 
-                        workflows). Enterprise sales cycle gives us 18-month head start.
-                    </li>
-                    <li style="margin-bottom: var(--spacing-md);">
-                        <strong>Risk:</strong> Regulations require human-in-loop for certain actions<br>
-                        <strong>Countermeasure:</strong> Modular architecture allows toggling autonomy per action type. 
-                        Already GDPR-compliant (right to human review).
-                    </li>
-                    <li>
-                        <strong>Risk:</strong> Can't hit $150K ARR in 90 days<br>
-                        <strong>Countermeasure:</strong> Founder has warm intros to 12 target brands (former colleagues). 
-                        Only need 2 to say yes for $100K ARR. Backup plan: extend runway by consulting.
-                    </li>
-                </ol>
-            </div>
-        </div>
-    </section>
-
-    <!-- Validation & Pitch -->
-    <section class="section" id="validation">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Validation Framework</h2>
-                <p class="section-subtitle">10 questions to de-risk before building</p>
-            </div>
-            
-            <div class="accordion" id="discoveryAccordion">
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>1. Can we access the right decision-makers?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> LinkedIn outreach to 20 VP Ops at target brands. Goal: 10 responses, 5 discovery calls.<br>
-                            <strong>Success Metric:</strong> 50% response rate, 2+ say "I'd pay for this tomorrow."
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>2. Is 40% headcount reduction believable?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Analyze 1000 support tickets from public datasets. Categorize by 
-                            automation potential.<br>
-                            <strong>Success Metric:</strong> 35%+ are "refund/cancel/update" (deterministic actions).
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>3. Will brands trust AI to handle refunds?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Show Wizard of Oz demo (fake AI, human backend) to 5 prospects. 
-                            Ask: "Would you pilot this?"<br>
-                            <strong>Success Metric:</strong> 3+ say yes.
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>4. Can we build the MVP in 30 days?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Spike: Connect to Shopify API, process 1 refund via LLM-generated JSON.<br>
-                            <strong>Success Metric:</strong> Working prototype in 1 week.
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>5. Is $10K/month price point acceptable?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Ask in discovery calls: "What's your current ops software budget?"<br>
-                            <strong>Success Metric:</strong> Average is $50K+/year (our pricing is 20% of that).
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>6. Can we differentiate from Zendesk AI?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Live demo comparison: Zendesk AI suggests response → human executes. 
-                            Flux Logic executes directly.<br>
-                            <strong>Success Metric:</strong> Prospects say "Oh, this is different" (not "this is better").
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>7. Will integration complexity kill adoption?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Map API complexity for top 5 platforms (Shopify, Stripe, Zendesk, 
-                            Gorgias, ShipStation).<br>
-                            <strong>Success Metric:</strong> All have OAuth + REST APIs (no custom SOAP nightmares).
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>8. Can we retain customers after the pilot?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Define "must have" threshold: If we don't reduce agent time by 30%+ 
-                            in 30 days, we fail.<br>
-                            <strong>Success Metric:</strong> 2/2 pilots convert to paid.
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>9. Is the market timing right?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Google Trends for "AI customer support" + job postings for 
-                            "VP Operations."<br>
-                            <strong>Success Metric:</strong> Search volume up 300%+ YoY, hiring frozen (cost-cutting mode).
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        <span>10. Can we raise capital if needed?</span>
-                        <span class="accordion-icon">▼</span>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            <strong>Test:</strong> Intro calls with 3 seed-stage VCs who invest in B2B SaaS.<br>
-                            <strong>Success Metric:</strong> 1+ says "Show me traction, I'm interested."
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="mt-3">
-                <h3 class="text-center">3-Slide Pitch Deck</h3>
-                <div class="carousel">
-                    <div class="carousel-track" id="carouselTrack">
-                        <div class="carousel-slide">
-                            <h3>Slide 1: The Problem</h3>
-                            <p style="font-size: 1.25rem; margin: var(--spacing-lg) 0;">
-                                "Mid-market D2C brands are drowning in support tickets. Hiring doesn't scale. 
-                                AI chatbots don't execute. Operations teams are stuck firefighting."
-                            </p>
-                            <div class="card-grid" style="margin-top: var(--spacing-lg);">
-                                <div class="card">
-                                    <h4>📈 50K+ tickets/month</h4>
-                                    <p>Typical mid-market brand volume</p>
-                                </div>
-                                <div class="card">
-                                    <h4>💰 $800K/year</h4>
-                                    <p>Cost of 20 support agents</p>
-                                </div>
-                                <div class="card">
-                                    <h4>⏱️ 6 hours</h4>
-                                    <p>Average resolution time</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="carousel-slide">
-                            <h3>Slide 2: The Solution</h3>
-                            <p style="font-size: 1.25rem; margin: var(--spacing-lg) 0;">
-                                "Flux Logic: Autonomous AI agents that resolve customer issues end-to-end—
-                                processing refunds, updating orders, triggering fulfillment—without human intervention."
-                            </p>
-                            <div class="card" style="margin-top: var(--spacing-lg);">
-                                <h4>How It Works</h4>
-                                <p>Customer submits ticket → LLM analyzes intent → API orchestration executes action → 
-                                Real-time validation confirms success → Customer receives resolution in 30 seconds</p>
-                            </div>
-                            <div class="mt-2 text-center">
-                                <span class="badge">40% headcount reduction</span>
-                                <span class="badge">87% cost savings</span>
-                                <span class="badge">12x faster resolution</span>
-                            </div>
-                        </div>
-                        
-                        <div class="carousel-slide">
-                            <h3>Slide 3: The Ask</h3>
-                            <p style="font-size: 1.25rem; margin: var(--spacing-lg) 0;">
-                                "Raising $1M seed round to scale from 2 pilot customers to $1M ARR in 12 months."
-                            </p>
-                            <div class="table-container" style="margin-top: var(--spacing-lg);">
-                                <table>
-                                    <thead>
-                                        <tr>
-                                            <th>Use of Funds</th>
-                                            <th>Amount</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td>Engineering (2 FTEs)</td>
-                                            <td>$400K</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Sales & Marketing</td>
-                                            <td>$300K</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Infrastructure & Ops</td>
-                                            <td>$200K</td>
-                                        </tr>
-                                        <tr>
-                                            <td>Founder Salary</td>
-                                            <td>$100K</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                            <p class="mt-2 text-center">
-                                <strong>18-month runway to profitability</strong>
-                            </p>
-                        </div>
-                    </div>
-                    <div class="carousel-controls">
-                        <button class="carousel-btn" id="prevBtn" disabled>← Previous</button>
-                        <button class="carousel-btn" id="nextBtn">Next →</button>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="mt-3">
-                <h3 class="text-center">Launch Checklist</h3>
-                <ul class="checklist">
-                    <li>
-                        <input type="checkbox" id="check1">
-                        <label for="check1">Complete 10 discovery calls with target customers</label>
-                    </li>
-                    <li>
-                        <input type="checkbox" id="check2">
-                        <label for="check2">Build Shopify + Zendesk integration MVP</label>
-                    </li>
-                    <li>
-                        <input type="checkbox" id="check3">
-                        <label for="check3">Test on 1000 real support tickets (accuracy >95%)</label>
-                    </li>
-                    <li>
-                        <input type="checkbox" id="check4">
-                        <label for="check4">Secure 2 pilot customers at $5K/month each</label>
-                    </li>
-                    <li>
-                        <input type="checkbox" id="check5">
-                        <label for="check5">Publish "State of E-commerce Operations 2026" report</label>
-                    </li>
-                    <li>
-                        <input type="checkbox" id="check6">
-                        <label for="check6">Launch website + start LinkedIn content engine</label>
-                    </li>
-                    <li>
-                        <input type="checkbox" id="check7">
-                        <label for="check7">Partner with 1 operations consultancy (revenue share)</label>
-                    </li>
-                    <li>
-                        <input type="checkbox" id="check8">
-                        <label for="check8">Achieve $150K ARR by Month 3</label>
-                    </li>
-                    <li>
-                        <input type="checkbox" id="check9">
-                        <label for="check9">Raise $1M seed round</label>
-                    </li>
-                </ul>
-            </div>
         </div>
     </section>
 
@@ -1893,53 +1844,56 @@
             <div class="footer-grid">
                 <div>
                     <h3 class="footer-title">Flux Logic</h3>
-                    <p>Autonomous Resolution Systems for Modern E-commerce</p>
+                    <p>Agentic Implementation Firm for Autonomous Resolution Systems</p>
                     <p style="margin-top: var(--spacing-md);">
-                        Ready to replace 40% of your operations headcount?
+                        We don't sell seats. We sell Resolutions.
                     </p>
-                </div>
-                
-                <div>
-                    <h3 class="footer-title">Quick Links</h3>
-                    <ul style="list-style: none;">
-                        <li style="margin-bottom: 0.5rem;"><a href="#value-prop">Value Proposition</a></li>
-                        <li style="margin-bottom: 0.5rem;"><a href="#architecture">Architecture</a></li>
-                        <li style="margin-bottom: 0.5rem;"><a href="#pricing">Pricing</a></li>
-                        <li style="margin-bottom: 0.5rem;"><a href="#roadmap">Roadmap</a></li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h3 class="footer-title">Contact Us</h3>
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" class="form-input" id="footerName" placeholder="Your Name" required>
-                            <span class="form-error">Name is required</span>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" class="form-input" id="footerEmail" placeholder="Email Address" required>
-                            <span class="form-error">Valid email is required</span>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" class="form-input" id="footerCompany" placeholder="Company Name" required>
-                            <span class="form-error">Company name is required</span>
-                        </div>
-                        <button type="submit" class="btn btn-primary" style="width: 100%;">Get in Touch</button>
-                    </form>
-                </div>
-                
-                <div>
-                    <h3 class="footer-title">Follow Us</h3>
-                    <ul class="social-links">
+                    <ul class="social-links" style="margin-top: var(--spacing-md);">
                         <li><a href="https://linkedin.com" aria-label="LinkedIn">in</a></li>
                         <li><a href="https://twitter.com" aria-label="Twitter">𝕏</a></li>
                         <li><a href="mailto:hello@fluxlogic.ai" aria-label="Email">✉</a></li>
                     </ul>
                 </div>
+                
+                <div>
+                    <h3 class="footer-title">Product</h3>
+                    <ul class="footer-links">
+                        <li><a href="#wedge">The Wedge</a></li>
+                        <li><a href="#proof">Proof Points</a></li>
+                        <li><a href="#demo">Live Demo</a></li>
+                        <li><a href="#architecture">Architecture</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-title">Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-title">Get Started</h3>
+                    <p style="margin-bottom: var(--spacing-md);">
+                        Ready to replace 40% of your operations headcount?
+                    </p>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="document.getElementById('auditModal').classList.add('active')">
+                        Request Resolution Audit
+                    </button>
+                    <p style="margin-top: var(--spacing-md); font-size: 0.875rem; color: var(--gray-500);">
+                        📧 hello@fluxlogic.ai<br>
+                        📍 San Francisco, CA
+                    </p>
+                </div>
             </div>
             
             <div class="footer-bottom">
-                <p>&copy; 2026 Flux Logic. All rights reserved. | Operations at the speed of thought.</p>
+                <p>&copy; 2026 Flux Logic. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
             </div>
         </div>
     </footer>
@@ -1948,49 +1902,78 @@
     <div class="modal" id="auditModal" role="dialog" aria-labelledby="modalTitle" aria-modal="true">
         <div class="modal-content">
             <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
-            <h2 id="modalTitle">Request Resolution Audit</h2>
-            <p>Discover how much you could save by automating 40% of your support operations.</p>
+            <h2 id="modalTitle">Request Free Resolution Audit</h2>
+            <p style="margin-bottom: var(--spacing-lg);">
+                Get a personalized Loom video showing exactly where your team is leaking $10K+/mo in efficiency.
+            </p>
             
             <form id="auditForm">
                 <div class="form-group">
-                    <label class="form-label" for="auditName">Full Name</label>
+                    <label class="form-label" for="auditName">Full Name *</label>
                     <input type="text" class="form-input" id="auditName" required>
                     <span class="form-error">Name is required</span>
                 </div>
                 
                 <div class="form-group">
-                    <label class="form-label" for="auditEmail">Email Address</label>
+                    <label class="form-label" for="auditEmail">Work Email *</label>
                     <input type="email" class="form-input" id="auditEmail" required>
                     <span class="form-error">Valid email is required</span>
                 </div>
                 
                 <div class="form-group">
-                    <label class="form-label" for="auditCompany">Company Name</label>
+                    <label class="form-label" for="auditCompany">Company Name *</label>
                     <input type="text" class="form-input" id="auditCompany" required>
                     <span class="form-error">Company name is required</span>
                 </div>
                 
                 <div class="form-group">
-                    <label class="form-label" for="auditTickets">Monthly Ticket Volume</label>
+                    <label class="form-label" for="auditRole">Your Role *</label>
+                    <select class="form-select" id="auditRole" required>
+                        <option value="">Select your role</option>
+                        <option value="vp-ops">VP Operations / COO</option>
+                        <option value="head-cx">Head of Customer Experience</option>
+                        <option value="founder">Founder / CEO</option>
+                        <option value="cto">CTO / Head of Engineering</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <span class="form-error">Please select your role</span>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="auditTickets">Monthly Ticket Volume *</label>
                     <input type="text" class="form-input" id="auditTickets" placeholder="e.g., 50,000" required>
                     <span class="form-error">Ticket volume is required</span>
                 </div>
                 
+                <div class="form-group">
+                    <label class="form-label" for="auditPlatform">Current Support Platform *</label>
+                    <select class="form-select" id="auditPlatform" required>
+                        <option value="">Select platform</option>
+                        <option value="zendesk">Zendesk</option>
+                        <option value="gorgias">Gorgias</option>
+                        <option value="intercom">Intercom</option>
+                        <option value="freshdesk">Freshdesk</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <span class="form-error">Please select your platform</span>
+                </div>
+                
                 <button type="submit" class="btn btn-primary" style="width: 100%;">
-                    <span id="auditSubmitText">Submit Request</span>
+                    <span id="auditSubmitText">Request My Free Audit</span>
                     <span class="loading" id="auditLoading" style="display: none;"></span>
                 </button>
+                
+                <p style="text-align: center; margin-top: var(--spacing-md); font-size: 0.875rem; color: var(--gray-600);">
+                    We'll analyze your data and send you a personalized Loom video within 48 hours.
+                </p>
             </form>
         </div>
     </div>
 
-    <!-- SVG Tooltip -->
-    <div id="svgTooltip" style="position: fixed; background: var(--obsidian); color: white; padding: var(--spacing-sm); 
-         border-radius: var(--border-radius); display: none; z-index: 9999; max-width: 300px; font-size: 0.875rem;
-         box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);"></div>
-
     <script>
-        // Navigation
+        // ========================================
+        // NAVIGATION
+        // ========================================
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const navLinks = document.getElementById('navLinks');
         
@@ -2010,28 +1993,14 @@
             });
         });
         
-        // Theme toggle
-        const themeToggle = document.getElementById('themeToggle');
-        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
-        
-        function setTheme(dark) {
-            document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-            themeToggle.textContent = dark ? '☀️' : '🌙';
-        }
-        
-        themeToggle.addEventListener('click', () => {
-            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-            setTheme(!isDark);
-        });
-        
-        // Initialize theme based on system preference
-        setTheme(prefersDark.matches);
-        
-        // Modal
-        const ctaBtn = document.getElementById('ctaBtn');
+        // ========================================
+        // MODAL MANAGEMENT
+        // ========================================
         const auditModal = document.getElementById('auditModal');
         const modalClose = document.getElementById('modalClose');
-        const auditForm = document.getElementById('auditForm');
+        const heroCtaBtn = document.getElementById('heroCtaBtn');
+        const auditCardBtn = document.getElementById('auditCardBtn');
+        const roiCtaBtn = document.getElementById('roiCtaBtn');
         
         function openModal() {
             auditModal.classList.add('active');
@@ -2043,23 +2012,36 @@
             document.body.style.overflow = '';
         }
         
-        ctaBtn.addEventListener('click', openModal);
-        modalClose.addEventListener('click', closeModal');
+        heroCtaBtn.addEventListener('click', openModal);
+        auditCardBtn.addEventListener('click', openModal);
+        roiCtaBtn.addEventListener('click', openModal);
+        modalClose.addEventListener('click', closeModal);
         
         auditModal.addEventListener('click', (e) => {
             if (e.target === auditModal) closeModal();
         });
         
-        // Form validation and submission
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && auditModal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+        
+        // ========================================
+        // FORM VALIDATION & SUBMISSION
+        // ========================================
+        const auditForm = document.getElementById('auditForm');
+        
         function validateEmail(email) {
             return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
         }
         
-        function handleFormSubmit(form, e) {
+        auditForm.addEventListener('submit', (e) => {
             e.preventDefault();
             
             let isValid = true;
-            const inputs = form.querySelectorAll('.form-input');
+            const inputs = auditForm.querySelectorAll('.form-input, .form-select');
             
             inputs.forEach(input => {
                 input.classList.remove('error');
@@ -2074,116 +2056,100 @@
             });
             
             if (isValid) {
-                const formData = {};
-                inputs.forEach(input => {
-                    formData[input.id] = input.value;
-                });
+                const formData = {
+                    name: document.getElementById('auditName').value,
+                    email: document.getElementById('auditEmail').value,
+                    company: document.getElementById('auditCompany').value,
+                    role: document.getElementById('auditRole').value,
+                    tickets: document.getElementById('auditTickets').value,
+                    platform: document.getElementById('auditPlatform').value
+                };
                 
                 console.log('Form submitted:', formData);
                 
                 // Show loading state
-                const submitBtn = form.querySelector('button[type="submit"]');
-                const submitText = form.querySelector('#auditSubmitText');
-                const loading = form.querySelector('#auditLoading');
+                const submitText = document.getElementById('auditSubmitText');
+                const loading = document.getElementById('auditLoading');
                 
-                if (submitText && loading) {
-                    submitText.style.display = 'none';
-                    loading.style.display = 'inline-block';
-                }
+                submitText.style.display = 'none';
+                loading.style.display = 'inline-block';
                 
                 // Simulate API call
                 setTimeout(() => {
-                    alert('Thank you! We\'ll be in touch within 24 hours to schedule your Resolution Audit.');
-                    form.reset();
+                    alert('Thank you! We\'ll analyze your data and send you a personalized Resolution Audit within 48 hours. Check your email for confirmation.');
+                    auditForm.reset();
                     closeModal();
                     
-                    if (submitText && loading) {
-                        submitText.style.display = 'inline';
-                        loading.style.display = 'none';
-                    }
+                    submitText.style.display = 'inline';
+                    loading.style.display = 'none';
                 }, 1500);
             }
+        });
+        
+        // ========================================
+        // ROI CALCULATOR
+        // ========================================
+        const ticketVolumeInput = document.getElementById('ticketVolume');
+        const agentCountInput = document.getElementById('agentCount');
+        const avgSalaryInput = document.getElementById('avgSalary');
+        const costPerTicketInput = document.getElementById('costPerTicket');
+        
+        function calculateROI() {
+            const ticketVolume = parseInt(ticketVolumeInput.value) || 50000;
+            const agentCount = parseInt(agentCountInput.value) || 20;
+            const avgSalary = parseInt(avgSalaryInput.value) || 40000;
+            const costPerTicket = parseFloat(costPerTicketInput.value) || 6.50;
+            
+            // Calculations based on business plan
+            const headcountReduction = 0.40; // 40%
+            const costReduction = 0.87; // 87%
+            const newCostPerTicket = 0.45;
+            
+            const reducedAgents = Math.floor(agentCount * headcountReduction);
+            const headcountSavings = reducedAgents * avgSalary;
+            
+            const currentAnnualTicketCost = (ticketVolume * 12) * costPerTicket;
+            const newAnnualTicketCost = (ticketVolume * 12) * newCostPerTicket;
+            const efficiencySavings = currentAnnualTicketCost - newAnnualTicketCost;
+            
+            const totalSavings = headcountSavings + efficiencySavings;
+            
+            // Flux Logic annual cost (from pricing: $4K/mo + $1.50 per resolution)
+            const resolutionsPerMonth = ticketVolume * 0.65; // 65% resolution rate
+            const fluxLogicMonthlyCost = 4000 + (resolutionsPerMonth * 1.50);
+            const fluxLogicAnnualCost = fluxLogicMonthlyCost * 12;
+            
+            const netSavings = totalSavings - fluxLogicAnnualCost;
+            const roiMonths = (fluxLogicAnnualCost / (netSavings / 12)).toFixed(1);
+            
+            // Update UI
+            document.getElementById('savingsAmount').textContent = `$${Math.floor(netSavings).toLocaleString()}`;
+            document.getElementById('headcountSavings').textContent = `$${Math.floor(headcountSavings / 1000)}K`;
+            document.getElementById('efficiencySavings').textContent = `$${Math.floor((efficiencySavings - fluxLogicAnnualCost) / 1000)}K`;
+            document.getElementById('roiMonths').textContent = roiMonths;
         }
         
-        auditForm.addEventListener('submit', (e) => handleFormSubmit(auditForm, e));
-        
-        const contactForm = document.getElementById('contactForm');
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            handleFormSubmit(contactForm, e);
+        // Recalculate on input change
+        [ticketVolumeInput, agentCountInput, avgSalaryInput, costPerTicketInput].forEach(input => {
+            input.addEventListener('input', calculateROI);
         });
         
-        // Accordion
-        const accordionHeaders = document.querySelectorAll('.accordion-header');
+        // Initial calculation
+        calculateROI();
         
-        accordionHeaders.forEach(header => {
-            header.addEventListener('click', () => {
-                const item = header.parentElement;
-                const isActive = item.classList.contains('active');
-                
-                // Close all accordion items
-                document.querySelectorAll('.accordion-item').forEach(i => {
-                    i.classList.remove('active');
-                });
-                
-                // Open clicked item if it wasn't active
-                if (!isActive) {
-                    item.classList.add('active');
-                }
-            });
+        // ========================================
+        // DEMO VIDEO
+        // ========================================
+        const playDemoBtn = document.getElementById('playDemoBtn');
+        
+        playDemoBtn.addEventListener('click', () => {
+            // Replace with actual video loading logic
+            alert('Demo video would play here. Showing 30-second resolution: Customer submits refund request → LLM analyzes intent → Shopify API processes refund → Email confirmation sent.');
         });
         
-        // Carousel
-        const carouselTrack = document.getElementById('carouselTrack');
-        const prevBtn = document.getElementById('prevBtn');
-        const nextBtn = document.getElementById('nextBtn');
-        let currentSlide = 0;
-        const totalSlides = 3;
-        
-        function updateCarousel() {
-            carouselTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
-            prevBtn.disabled = currentSlide === 0;
-            nextBtn.disabled = currentSlide === totalSlides - 1;
-        }
-        
-        prevBtn.addEventListener('click', () => {
-            if (currentSlide > 0) {
-                currentSlide--;
-                updateCarousel();
-            }
-        });
-        
-        nextBtn.addEventListener('click', () => {
-            if (currentSlide < totalSlides - 1) {
-                currentSlide++;
-                updateCarousel();
-            }
-        });
-        
-        // SVG Interactive tooltips
-        const svgNodes = document.querySelectorAll('.svg-node');
-        const tooltip = document.getElementById('svgTooltip');
-        
-        svgNodes.forEach(node => {
-            node.addEventListener('mouseenter', (e) => {
-                const tooltipText = node.getAttribute('data-tooltip');
-                if (tooltipText) {
-                    tooltip.textContent = tooltipText;
-                    tooltip.style.display = 'block';
-                }
-            });
-            
-            node.addEventListener('mousemove', (e) => {
-                tooltip.style.left = e.pageX + 10 + 'px';
-                tooltip.style.top = e.pageY + 10 + 'px';
-            });
-            
-            node.addEventListener('mouseleave', () => {
-                tooltip.style.display = 'none';
-            });
-        });
-        
-        // Lazy loading for sections (intersection observer)
+        // ========================================
+        // INTERSECTION OBSERVER FOR ANIMATIONS
+        // ========================================
         const sections = document.querySelectorAll('.section');
         
         const observerOptions = {
@@ -2208,20 +2174,7 @@
             section.style.animationDelay = `${index * 0.1}s`;
         });
         
-        // Keyboard navigation
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && auditModal.classList.contains('active')) {
-                closeModal();
-            }
-        });
-        
-        // Performance: Preload critical resources
-        const link = document.createElement('link');
-        link.rel = 'preconnect';
-        link.href = 'https://fonts.googleapis.com';
-        document.head.appendChild(link);
-        
-        console.log('🚀 Flux Logic landing page loaded successfully');
+        console.log('🚀 Flux Logic v2 loaded successfully');
         console.log('💡 Operations at the speed of thought.');
     </script>
 </body>
